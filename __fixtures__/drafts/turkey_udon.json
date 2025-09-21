@@ -1,0 +1,18 @@
+{
+  "card": {
+    "title": "Spicy Turkey Udon Stir Fry",
+    "servings": 4,
+    "time": "25 minutes",
+    "steps": [
+      "Cook udon until tender, drain.",
+      "Brown ground turkey with ginger.",
+      "Add sauce and veggies, toss with noodles."
+    ]
+  },
+  "ingredients": [
+    { "name": "udon noodles", "quantity": 12, "unit": "oz" },
+    { "name": "ground turkey", "quantity": 1, "unit": "lb" },
+    { "name": "ginger", "quantity": 1, "unit": "tbsp" }
+  ],
+  "nutrients": { "calories": 480, "protein": 32, "carbs": 55, "fat": 14 }
+}
